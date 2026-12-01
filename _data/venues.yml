@@ -46,13 +46,13 @@
   address: Langesøvej 146, 5462 Morud
   date: 19.-20. dec. kl. 10-16
 
-- name: Kunsthåndværkermarked Lillebælt
+- name: Kunstnerjulemarked Filosoffen
   type: market
   active: true
-  url: https://lillebæltværftetsvenner.dk/aabent-hus
-  description: Lillebæltværftets Venner
-  address: Havnegade 98, 5500 Middelfart
-  date: Søndag d. 21. juni og<br>Søndag d. 19. juli 2026 kl. 10-16
+  url: https://kulturmaskinen.dk/filosoffen/udstillinger-og-events
+  description: 
+  address: Filosofgangen 30, 5000 Odense C
+  date: 4.- 6. dec 2026, kl. 11-17
 
 # === Tidligere (nyeste øverst) ===
 
