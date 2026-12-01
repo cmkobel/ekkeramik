@@ -103,7 +103,7 @@
   type: market
   active: false
   url:  https://hoervaevsmuseet.dk/
-  date: November 2026
+  description: To weekender i november 2026
   
 - name: Hørvævsmuseet på Krengerup slot
   active: false
