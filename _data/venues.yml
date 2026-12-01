@@ -43,7 +43,6 @@
   type: market
   active: true
   url: https://kulturmaskinen.dk/filosoffen/udstillinger-og-events
-   
   address: Filosofgangen 30, 5000 Odense C
   date: 4.- 6. dec 2026, kl. 11-17
   
@@ -54,20 +53,13 @@
   address: Torupvej 7, Sandager, 5610 Assens
   date: 12.-13. dec. kl. 10-16
   
-- name: Forårsmarked Langesø
+- name: Julemarked Langesø
   type: market
   active: true
   url: https://langesoe.dk/marked-messe/
   address: Langesøvej 146, 5462 Morud
   date: 19.-20. dec. kl. 10-16
 
-- name: Kunstnerjulemarked Filosoffen
-  type: market
-  active: true
-  url: https://kulturmaskinen.dk/filosoffen/udstillinger-og-events
-  description: 
-  address: Filosofgangen 30, 5000 Odense C
-  date: 4.- 6. dec 2026, kl. 11-17
 
 # === Tidligere (nyeste øverst) ===
 
@@ -83,16 +75,9 @@
   active: false
   url: https://www.aeblefestivalassens.dk/foedevaremarked/
 
-- name: Julemarked Filosoffen
+- name: Kunstnerjulemarked Filosoffen
   active: false
   url: https://kulturmaskinen.dk/filosoffen/udstillinger-og-events
-
-- name: Forårsmarked Sanderumgaard
-  type: market
-  active: false
-  url: https://www.sanderumgaard.dk/marked
-  address: Sanderumgårdvej 150, 5220 Odense
-  date: Søndag d. 3. maj 2026 kl. 10–16
 
 - name: Galleri Langager
   active: false
@@ -114,6 +99,13 @@
   url: https://www.kulturhusetindustrien.dk/
   description: "Udstiller sammen med [Karina Helledie Vandkrog](https://www.instagram.com/artbykhelledie){:target=\"_blank\" rel=\"noopener noreferrer\"}. En udstilling der tager udgangspunkt i naturens kraft, lys og livfuldhed."
 
+- name: Julemarked Hørvævsmuseet
+  type: market
+  active: false
+  url:  https://hoervaevsmuseet.dk/
+  address: 
+  date: November 2026
+  
 - name: Hørvævsmuseet på Krengerup slot
   active: false
   url: https://hoervaevsmuseet.dk/
